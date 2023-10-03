@@ -6,5 +6,16 @@ Prerequisites Hardware: Raspberry Pi, WaveShare high precision AD DA converter w
 
 Prerequisites Software: WaveShare-ADS1256 cloned and compiled, cpufrequtils installed and rpi in powersave mode.
 
+To switch off power led:
+```
+dtparam=pwr_led_activelow=off
+```
+
+To switch off activity led:
+```
+dtparam=act_led_trigger=none
+dtparam=act_led_activelow=off
+```
+
  
 
