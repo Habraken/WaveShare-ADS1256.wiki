@@ -17,5 +17,7 @@ dtparam=act_led_trigger=none
 dtparam=act_led_activelow=off
 ```
 
+To access the WavesShare ADS1256 with SPI trhu DMA with ```rpi_adc_stream```, the SPI bus has to be disabled! 
+
  
 
