@@ -6,7 +6,7 @@ Prerequisites Hardware: Raspberry Pi, WaveShare high precision AD DA converter w
 
 Prerequisites Software: WaveShare-ADS1256 cloned and compiled, cpufrequtils installed and rpi in powersave mode.
 
-To switch off power led:
+To switch off power led add these lines to the ```/boot/config.txt``` file:
 ```
 dtparam=pwr_led_activelow=off
 ```
